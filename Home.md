@@ -1,3 +1,21 @@
-Welcome to the Reputation wiki!
+**_THIS WIKI IS A WIP AND NOT YET FINISHED_**
 
-WIP wiki for the Reputation mod
+# The Reputation Mod
+
+# Datapack Side
+
+## Basic Formatting
+
+## Defining a faction
+
+## AI changes
+
+## Chat Icons
+
+# Resourcepack Side
+
+## Basic Formatting
+
+## Faction Icons
+
+## Chat Icons
