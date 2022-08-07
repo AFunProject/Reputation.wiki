@@ -4,21 +4,27 @@
 
 [Datapack Side](https://github.com/AFunProject/Reputation/wiki#datapack-side)
 
-     [Basic Formatting](https://github.com/AFunProject/Reputation/wiki#basic-formatting)
-     [Defining a Faction](https://github.com/AFunProject/Reputation/wiki#defining-a-faction)
-     [AI Changes](https://github.com/AFunProject/Reputation/wiki#ai-changes)
-     [Chat Icons](https://github.com/AFunProject/Reputation/wiki#chat-icons)
+[Basic Formatting](https://github.com/AFunProject/Reputation/wiki#basic-formatting)
+
+[Defining a Faction](https://github.com/AFunProject/Reputation/wiki#defining-a-faction)
+
+[AI Changes](https://github.com/AFunProject/Reputation/wiki#ai-changes)
+
+[Chat Icons](https://github.com/AFunProject/Reputation/wiki#chat-icons)
 
 [Resourcepack Side](https://github.com/AFunProject/Reputation/wiki#resourcepack-side)
 
-     [Basic Formatting](https://github.com/AFunProject/Reputation/wiki#basic-formatting-1)
-     [Faction Icons](https://github.com/AFunProject/Reputation/wiki#faction-icons)
-     [Chat Icons](https://github.com/AFunProject/Reputation/wiki#chat-icons-1)
+[Basic Formatting](https://github.com/AFunProject/Reputation/wiki#basic-formatting-1)
+
+[Faction Icons](https://github.com/AFunProject/Reputation/wiki#faction-icons)
+
+[Chat Icons](https://github.com/AFunProject/Reputation/wiki#chat-icons-1)
 
 [Additional Information](https://github.com/AFunProject/Reputation/wiki#additional-information)
 
-     [Commands](https://github.com/AFunProject/Reputation/wiki#commands)
-     [Villager Trading](https://github.com/AFunProject/Reputation/wiki#villager-trading)
+[Commands](https://github.com/AFunProject/Reputation/wiki#commands)
+
+[Villager Trading](https://github.com/AFunProject/Reputation/wiki#villager-trading)
 
 # The Reputation Mod
 
