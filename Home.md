@@ -12,7 +12,11 @@ The most important thing to note about this mod is that it aims to be nearly ful
 
 ## Basic Formatting
 
+A datapack is basically just a pack.mcmeta file zipped together with a data folder. To learn more about the basics of a datapack, please consult [this vanilla wiki page](https://minecraft.fandom.com/wiki/Data_pack). All of the files and folder you will need for this mod will be under `data/reputation`.
+
 ## Defining a faction
+
+The faction system in this mod is what you will use to group mobs, AI changes, and even players together. Everything about a faction is customizable, including the name of the faction, it's enemy factions, and even the icon representing the faction. Note that to apply almost any of the changes from this mod to a specific mob, that mob must be within a faction (even if its a dummy faction without any real usages).
 
 ### File Structure
 
