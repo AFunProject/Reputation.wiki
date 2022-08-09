@@ -30,7 +30,7 @@ Here is a short description on what each of those do:
 
 ```
 name: This is the name of faction. It can be whatever combination of letters you want it to be, 
-as long as it is a string within the bounds of a resource location (no capital letter, generally 
+as long as it is a string within the bounds of a resource location (no capital letters, generally 
 no special characters other than _-)
 
 default_reputation: This is the reputation value that every player will start at for the faction. 
