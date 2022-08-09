@@ -24,7 +24,7 @@ All faction files will be in json format and must be located with a `factions` f
 
 ### Parameter Values
 
-For a faction to be read in correct, all of the following parameter values should be present within the file: `name, default_reputation, lower_reputation_bound, upper_reputation_bound, weighted_murder, weighted_looting, weighted_fleeing, members, and enemies`
+For a faction to be read in correctly, all of the following parameter values should be present within the file: `name, default_reputation, lower_reputation_bound, upper_reputation_bound, weighted_murder, weighted_looting, weighted_fleeing, members, and enemies`
 
 Here is a short description on what each of those do:
 
