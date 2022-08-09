@@ -12,7 +12,7 @@ The most important thing to note about this mod is that it aims to be nearly ful
 
 ## Basic Formatting
 
-A datapack is basically just a pack.mcmeta file zipped together with a data folder. To learn more about the basics of a datapack, please consult [this vanilla wiki page](https://minecraft.fandom.com/wiki/Data_pack). All of the files and folder you will need for this mod will be under `data/reputation`.
+A datapack is basically just a pack.mcmeta file zipped together with a data folder. To learn more about the basics of a datapack, please consult [this vanilla wiki page](https://minecraft.fandom.com/wiki/Data_pack). All of the files and folders you will need for this mod will be under `data/reputation`.
 
 ## Defining a faction
 
