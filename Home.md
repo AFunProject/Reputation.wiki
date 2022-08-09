@@ -20,9 +20,79 @@ The faction system in this mod is what you will use to group mobs, AI changes, a
 
 ### File Structure
 
+All faction files will be in json format and must be located with a `factions` folder under the base directory. The name of the file itself _does not matter_ as long as the file it is a json, as everything about the faction will be defined by various parameters within that file.
+
 ### Parameter Values
 
+For a faction to be read in correct, all of the following parameter values should be present within the file: `name, default_reputation, lower_reputation_bound, upper_reputation_bound, weighted_murder, weighted_looting, weighted_fleeing, members, and enemies`
+
+Here is a short description on what each of those do:
+
+```
+name: This is the name of faction. It can be whatever combination of letters you want it to be, as long as it is a string within the bounds of a resource location (no capital letter, generally no special characters other than _-)
+
+default_reputation: This is the reputation value that every player will start at for the faction. Any integer value is accepted.
+
+lower_reputation_bound: This is the lower bound of neutral reputation. Any reputation value at or below this value will count as the player being in "bad" standing with the faction. Any integer value is accepted.
+
+upper_reputation_bound: This is the upper bound of neutral reputation. Any reputation value at or above this value will count as the player being in "good" standing with the faction. Any integer value is accepted.
+
+weighted_murder: This is the amount of reputation lost for each entity member of the faction that sees the player kill another member of the faction. Any integer value is accepted.
+
+weighted_looting: This is the amount of reputation lost for each entity member of the faction that sees the player open a chest belonging to the faction. Some mobs are pretty greedy... Any integer value is accepted.
+
+weighted_fleeing: This is the amount of reputation lost when an enemy of a faction that the player is not currently in escapes during combat with the player. The reputation lost here for the faction that the enemy is a part of. Any integer value is accepted.
+
+members: This is an array list of all entity members of the faction. Only living entities are allowed to be added to a faction.
+
+enemies: This is an array list of all enemy factions of the current faction being defined. The mobs from the defined faction will not like the ones from enemy factions. (This has not yet been implemented)
+```
+
 ### Example
+
+```
+{
+
+     "name": "villager",
+
+     "default_reputation": 50,
+
+     "lower_reputation_bound": -50,
+
+     "upper_reputation_bound": 50,
+
+     "weighted_murder": 5,
+
+     "weighted_looting": 2,
+
+     "weighted_fleeing": 3,
+
+     "members": [
+
+          "minecraft:villager",
+
+          "guardvillagers:guard",
+
+          "minecraft:iron_golem",
+
+          "minecraft:wandering_trader"
+
+     ],
+
+     "enemies": [
+
+          "reputation:illager",
+
+          "reputation:skeleton",
+
+          "reputation:nether",
+
+          "reputation:piglin"
+
+     ]
+
+}
+```
 
 ## AI changes
 
