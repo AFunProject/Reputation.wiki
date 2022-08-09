@@ -52,7 +52,7 @@ sees the player open a chest belonging to the faction. Some mobs are pretty gree
 value is accepted.
 
 weighted_fleeing: This is the amount of reputation lost when an enemy of a faction that the player 
-is not currently in escapes during combat with the player. The reputation lost here for the faction 
+is not currently in escapes during combat with the player. The reputation lost here is for the faction 
 that the enemy is a part of. Any integer value is accepted.
 
 members: This is an array list of all entity members of the faction. Only living entities are allowed 
