@@ -12,9 +12,27 @@ The most important thing to note about this mod is that it aims to be nearly ful
 
 ## Defining a faction
 
+### File Structure
+
+### Parameter Values
+
+### Example
+
 ## AI changes
 
+### File Structure
+
+### Reputation Bounds
+
+### Example
+
 ## Chat Icons
+
+### File Structure
+
+### Event Triggers
+
+### Example
 
 # Resourcepack Side
 
@@ -22,10 +40,22 @@ The most important thing to note about this mod is that it aims to be nearly ful
 
 ## Faction Icons
 
+### File Structure
+
 ## Chat Icons
+
+### File Structure
 
 # Additional Information
 
 ## Commands
+
+### addreputation
+
+### setreputation
+
+### addplayerfaction
+
+### removeplayerfaction
 
 ## Villager Trading
