@@ -20,7 +20,7 @@ The faction system in this mod is what you will use to group mobs, AI changes, a
 
 ### File Structure
 
-All faction files will be in json format and must be located with a `factions` folder under the base directory. The name of the file itself _does not matter_ as long as the file it is a json, as everything about the faction will be defined by various parameters within that file.
+All faction files will be in json format and must be located with a `factions` folder under the base directory. The name of the file itself _does not matter_ as long as the file is a json, as everything about the faction will be defined by various parameters within that file.
 
 ### Parameter Values
 
