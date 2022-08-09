@@ -1,5 +1,7 @@
 **_THIS WIKI IS A WIP AND NOT YET FINISHED_**
 
+_To help navigate this wiki, you can use the bar on the side of the page to jump around_
+
 # The Reputation Mod
 
 Welcome to the wiki for the reputation mod! This page will serve as a comprehensive guide to using the mod as well as answer a few questions about some common issues you may run into when configuring the mod.
