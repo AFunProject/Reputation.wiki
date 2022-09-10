@@ -95,7 +95,28 @@ from the defined faction will not like the ones from enemy factions. (This has n
 
 ## AI changes
 
+In order to be able to change the AI for an entity, it must be assigned to a faction!
+
 ### File Structure
+The AI file should be called `ai.json` and should be located directly under the base directory. This is the only place AI changes will be read from.
+
+### Parameter Values
+
+For the AI file to be read in correctly, all of the following parameter values should be present within the file: `passive_fleeing`, `hostile`, `passive`, `injured_fleeing`, and trading`
+
+Here is a short description on what each of those do:
+
+```
+passive_fleeing: All mobs in this will flee from the players in the specified reputation standing. The default standing is "bad".
+
+hostile: All neutral mobs in this list will become hostile towards the player in the specified reputation standing. The default standing is "bad".
+
+passive: All hostile mobs in this list will become passive towards the player in the specified reputation standing. The default standing is "good".
+
+injured_fleeing: If a mob is in this list, there is a chance that it will attempt to flee from battle from players in the specified reputation standing. If the player is in the same faction as the mob it will not attempt to flee. The default standing is "neutral".
+
+trading: (Currently only affects villagers) Any mob in this list will have their trading prices changed based on the reputation of the player. The specified reputation standing acts as a cutoff in this case where the mob will refuse to trade with the player. The default standing is "neutral".
+```
 
 ### Reputation Bounds
 
