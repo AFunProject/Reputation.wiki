@@ -117,7 +117,8 @@ passive: All hostile mobs in this list will become passive towards the player in
 The default standing is "good".
 
 injured_fleeing: If a mob is in this list, there is a chance that it will attempt to flee from battle from players 
-in the specified reputation standing. If the player is in the same faction as the mob it will not attempt to flee. The default standing is "neutral".
+in the specified reputation standing. If the player is in the same faction as the mob it will not attempt to flee. 
+The default standing is "neutral".
 
 trading: (Currently only affects villagers) Any mob in this list will have their trading prices changed based on 
 the reputation of the player. The specified reputation standing acts as a cutoff in this case where the mob will 
