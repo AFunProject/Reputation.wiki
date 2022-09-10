@@ -24,7 +24,7 @@ All faction files will be in json format and must be located with a `factions` f
 
 ### Parameter Values
 
-For a faction to be read in correctly, all of the following parameter values should be present within the file: `name, default_reputation, lower_reputation_bound, upper_reputation_bound, weighted_murder, weighted_looting, weighted_fleeing, members, and enemies`
+For a faction to be read in correctly, all of the following parameter values should be present within the file: `name, default_reputation, lower_reputation_bound, upper_reputation_bound, currency, weighted_murder, weighted_looting, weighted_fleeing, members, and enemies`
 
 Here is a short description on what each of those do:
 
@@ -43,6 +43,10 @@ value is accepted.
 upper_reputation_bound: This is the upper bound of neutral reputation. Any reputation value at 
 or above this value will count as the player being in "good" standing with the faction. Any integer 
 value is accepted.
+
+currency: This is the item that the faction accepts as it's main form of currency. This is used for
+the ledger system. Any string value is accepted, but if it is not a valid item, it will default to
+"minecraft:emerald"
 
 weighted_murder: This is the amount of reputation lost for each entity member of the faction that 
 sees the player kill another member of the faction. Any integer value is accepted.
@@ -66,45 +70,26 @@ from the defined faction will not like the ones from enemy factions. (This has n
 
 ```
 {
-
      "name": "villager",
-
      "default_reputation": 50,
-
      "lower_reputation_bound": -50,
-
      "upper_reputation_bound": 50,
-
+     "currency": "minecraft:emerald"
      "weighted_murder": 5,
-
      "weighted_looting": 2,
-
      "weighted_fleeing": 3,
-
      "members": [
-
           "minecraft:villager",
-
           "guardvillagers:guard",
-
           "minecraft:iron_golem",
-
           "minecraft:wandering_trader"
-
      ],
-
      "enemies": [
-
           "reputation:illager",
-
           "reputation:skeleton",
-
           "reputation:nether",
-
           "reputation:piglin"
-
      ]
-
 }
 ```
 
