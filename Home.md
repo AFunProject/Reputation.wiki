@@ -197,22 +197,40 @@ A resourcepack is basically just a pack.mcmeta file zipped together with an asse
 
 ## Faction Icons
 
+This is the main icon for the faction used when gaining/losing reputation for the faction as well as what is rendered above an entity's head within the faction when the client side debug info is turned on.
+
 ### File Structure
+
+All faction icon files will be in a folder located at `textures/icons` under the base directory of the resourcepack. The name of the file must be in the form of `faction_factionname.png`. For example, if you have a faction called `villager`, then the icon for that faction would have to be called `faction_villager.png`
 
 ## Chat Icons
 
+This is where the chat icons on the datapack side will pull their resources from. Any chat icons referenced there must be valid resources here, otherwise  the default missing texture icon will be rendered instead.
+
 ### File Structure
+
+All chat icon files will be in a folder located at `textures/chat` under the base directory of the resourcepack. The name of the file must be in the form of `file.png` and should be a square image, but otherwise you can do basically whatever you want For example, if you are referencing an icon called `meat` from the datapack side, that file should be `meat.png` on this side.
 
 # Additional Information
 
 ## Commands
 
+There are a few commands for externally manipulating the reputation values for specific factions. Commands are also currently the only way of adding players to a faction (or removing them from one).
+
 ### addreputation
+
+This command adds a set amount of reputation for the specified faction for the player. It can be formatted as `/addreputation reputation:factionname amount` (this only works if a player is running the command) or `/addreputation reputation:factionname player amount` For example, if you wanted to add `5` to the reputation of a faction called `villager` for the player `player123`, you would do `/addreputation reputation:villager player123 5`
 
 ### setreputation
 
+This command sets the reputation for the specified faction for the player to the specified amount. It can be formatted as `/setreputation reputation:factionname amount` (this only works if a player is running the command) or `/setreputation reputation:factionname player amount` For example, if you wanted to set the reputation of a faction called `villager` for the player `player123`, to `69` you would do `/setreputation reputation:villager player123 69`
+
 ### addplayerfaction
+
+This command allows you to add a player to a defined faction. It can be formatted as `/addplayerfaction reputation:factionname` (this only works if a player is running the command) or `/addplayerfaction reputation:factionname player` For example, if you wanted to add the player `player123` to the faction called `villager`, you would do `/addplayerfaction reputation:villager player123`
 
 ### removeplayerfaction
 
-## Villager Trading
+This command allows you to remove a player a player from a faction, if they are a part of that faction. If they are not already a part of that faction, the command will do nothing. It can be formatted as `/removeplayerfaction reputation:factionname` (this only works if a player is running the command) or `/removeplayerfaction reputation:factionname player` For example, if you wanted to remove the player `player123` from the faction called `villager`, you would do `/removeplayerfaction reputation:villager player123`
+
+## Ledger System
