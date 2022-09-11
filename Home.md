@@ -162,11 +162,13 @@ As of reputation V`0.9.2` there are 4 different events for chat icons. In order 
 ```
 idle: This event has a random chance of firing once every second.
 
-idle_faction: This event fires whenever the idle event does, but only if there are other mobs in the same faction nearby
+idle_faction: This event fires whenever the idle event does, but only if there are other mobs in the same faction 
+nearby
 
 engage: This event fires when the mob is in battle with another entity
 
-flee: This event fires when the mob is fleeing via the "injured_fleeing" or "passive_fleeing" changes within the AI file of the mod
+flee: This event fires when the mob is fleeing via the "injured_fleeing" or "passive_fleeing" changes within the 
+AI file of the mod
 ```
 
 ### Example
