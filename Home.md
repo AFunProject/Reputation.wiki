@@ -173,6 +173,7 @@ AI file of the mod
 
 ### Example
 
+```
 {
      "name": "minecraft:villager",
      "idle": [
@@ -186,6 +187,7 @@ AI file of the mod
      "flee": [
 	]
 }
+```
 
 # Resourcepack Structure
 
