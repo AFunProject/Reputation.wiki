@@ -157,7 +157,7 @@ All chat icon files will be in a `chat` folder under the base directory of the d
 
 ### Event Triggers
 
-As of reputation V`0.9.2` there are 4 different events for chat icons. In order of lowest to higher priority, those are `idle`, `idle_faction`, `engage`, and `flee`. The priority in this case just means which event will push it's icons to the client in case of multiple being active at once. Within each event goes a list of icons that will be tied to the event when it gets fired. Here is a short description for each of the events.
+As of reputation `V0.9.2` there are 4 different events for chat icons. In order of lowest to higher priority, those are `idle`, `idle_faction`, `engage`, and `flee`. The priority in this case just means which event will push it's icons to the client in case of multiple being active at once. Within each event goes a list of icons that will be tied to the event when it gets fired. Here is a short description for each of the events.
 
 ```
 idle: This event has a random chance of firing once every second.
