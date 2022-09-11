@@ -213,6 +213,8 @@ All chat icon files will be in a folder located at `textures/chat` under the bas
 
 # Additional Information
 
+Here is some additional information not directly related to either the datapack or resourcepack sides of the mod.
+
 ## Commands
 
 There are a few commands for externally manipulating the reputation values for specific factions. Commands are also currently the only way of adding players to a faction (or removing them from one).
@@ -234,3 +236,17 @@ This command allows you to add a player to a defined faction. It can be formatte
 This command allows you to remove a player a player from a faction, if they are a part of that faction. If they are not already a part of that faction, the command will do nothing. It can be formatted as `/removeplayerfaction reputation:factionname` (this only works if a player is running the command) or `/removeplayerfaction reputation:factionname player` For example, if you wanted to remove the player `player123` from the faction called `villager`, you would do `/removeplayerfaction reputation:villager player123`
 
 ## Ledger System
+
+The ledger system is a system that allows you to trade a form of currency in order to increase your reputation with that faction. As of `V0.9.2` it is currently the only way to gain reputation for a faction other than either the `addreputation` or `setrputation` commands.
+
+### Currency Bag
+
+The currency bag is a bundle of the specified currency item for the faction. The default crafting method for this is to surround a piece of leather with 8 of the currency from the desired faction. Grabbing a faction bag from the creative menu or from JEI cheat mode currently does not work, as custom nbt data is attached to the bag when it is crafted.
+
+### Signing a Bag
+
+The currency bag must be signed before it can be deposited into a ledger and converted into positive reputation for that faction. For this to work, you must right click a ledger book block with a currency bag that has the correct nbt data from crafting while holding an ink sac in your offhand. You get double the reputation increase if there is a mob from the faction within the vicinity to witness you signing the bag at the ledger book.
+
+### Depositing a Bag
+
+After a currency bag is signed, it can then be deposited into a ledger block. Once the sun goes down all currency bags will be processed and the correct reputation increase will be distributed to the factions you signed bags for.
