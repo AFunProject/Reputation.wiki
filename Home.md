@@ -149,11 +149,41 @@ The parameter values for the AI file mention "reputation bounds". Those are simp
 
 ## Chat Icons
 
+Chat Icons are a way to let user define images be rendered above the heads of whatever mobs are defined in the files as if the mobs are talking.
+
 ### File Structure
+
+All chat icon files will be in a `chat` folder under the base directory of the datapack. It does not matter what the names of the files are, but there has to be a file for every mob that you want to add chat icons to. The `name` parameter within each json file dictates what mob is being targeted by the file.
 
 ### Event Triggers
 
+As of reputation V`0.9.2` there are 4 different events for chat icons. In order of lowest to higher priority, those are `idle`, `idle_faction`, `engage`, and `flee`. The priority in this case just means which event will push it's icons to the client in case of multiple being active at once. Within each event goes a list of icons that will be tied to the event when it gets fired. Here is a short description for each of the events.
+
+```
+idle: This event has a random chance of firing once every second.
+
+idle_faction: This event fires whenever the idle event does, but only if there are other mobs in the same faction nearby
+
+engage: This event fires when the mob is in battle with another entity
+
+flee: This event fires when the mob is fleeing via the "injured_fleeing" or "passive_fleeing" changes within the AI file of the mod
+```
+
 ### Example
+
+{
+     "name": "minecraft:villager",
+     "idle": [
+     "meat"
+     ],
+     "idle_faction": [
+	"skele", "creeper"
+	],
+     "engage": [
+	],
+     "flee": [
+	]
+}
 
 # Resourcepack Structure
 
