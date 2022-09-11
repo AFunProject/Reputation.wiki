@@ -127,7 +127,25 @@ refuse to trade with the player. The default standing is "neutral".
 
 ### Reputation Bounds
 
+The parameter values for the AI file mention "reputation bounds". Those are simply the values in reputation that the player has to be in, bounded by your higher and lower reputation bounds from the faction file. `good` reputation means the player's reputation for that faction has to be equal to or greater than the upper reputation bound, `neutral` reputation means the player's reputation for that faction has to be in between the higher and lower reputation bounds, and `bad` reputation means that the player's reputation for that faction has to be less than or equal to the lower reputation bound. A reputation bound for a mob can be defined like `minecraft:villager:bad`
+
 ### Example
+
+```
+{
+  "passive_fleeing": [
+    "minecraft:villager:neutral"
+  ],
+  "hostile": [],
+  "passive": [],
+  "injured_fleeing": [
+    "minecraft:pillager"
+  ],
+  "trading": [
+    "minecraft:villager"
+	]
+}
+```
 
 ## Chat Icons
 
