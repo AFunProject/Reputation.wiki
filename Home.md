@@ -1,5 +1,3 @@
-**_THIS WIKI IS A WIP AND NOT YET FINISHED_**
-
 _To help navigate this wiki, you can use the bar on the side of the page to jump around_
 
 # The Reputation Mod
