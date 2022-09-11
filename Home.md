@@ -193,6 +193,8 @@ AI file of the mod
 
 ## Basic Formatting
 
+A resourcepack is basically just a pack.mcmeta file zipped together with an assets folder. To learn more about the basics of a resourcepack, please consult [this vanilla wiki page](https://minecraft.fandom.com/wiki/Resource_Pack). All of the files and folders you will need for this mod will be under `assets/reputation`.
+
 ## Faction Icons
 
 ### File Structure
