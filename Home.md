@@ -235,16 +235,16 @@ This command allows you to remove a player a player from a faction, if they are 
 
 ## Ledger System
 
-The ledger system is a system that allows you to trade a form of currency in order to increase your reputation with that faction. As of `V0.9.2` it is currently the only way to gain reputation for a faction other than either the `addreputation` or `setrputation` commands.
+The ledger system is a system that allows you to trade a form of currency in order to increase your reputation with that faction. As of `V0.9.5` it is currently the only way to gain reputation for a faction other than either the `addreputation` or `setrputation` commands.
 
 ### Currency Bag
 
-The currency bag is a bundle of the specified currency item for the faction. The default crafting method for this is to surround a piece of leather with 8 of the currency from the desired faction. Grabbing a faction bag from the creative menu or from JEI cheat mode currently does not work, as custom nbt data is attached to the bag when it is crafted.
+The currency bag is a bundle of the specified currency item for the faction. The default crafting method for this is to surround a piece of leather with 8 of the currency from the desired faction. Grabbing a faction bag from the creative menu or from JEI cheat mode currently does not work at the moment, as custom nbt data is attached to the bag when it is crafted.
 
 ### Signing a Bag
 
 The currency bag must be signed before it can be deposited into a ledger and converted into positive reputation for that faction. For this to work, you must right click a ledger book block with a currency bag that has the correct nbt data from crafting while holding an ink sac in your offhand. You get double the reputation increase if there is a mob from the faction within the vicinity to witness you signing the bag at the ledger book.
 
-### Depositing a Bag
+### Depositing
 
-After a currency bag is signed, it can then be deposited into a ledger block. Once the sun goes down all currency bags will be processed and the correct reputation increase will be distributed to the factions you signed bags for.
+After a currency bag is signed, it can then be deposited into a ledger block. Once the sun goes down all currency bags will be processed and the correct reputation increase will be distributed to the factions you signed bags for. You can put whatever you want into a ledger, but be careful since it will not let you take anything out and its inventory gets cleared during the sunset check! This is to act as insurance in multiplayer worlds so that other players cannot interfere with your deposits.
